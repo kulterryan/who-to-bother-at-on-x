@@ -1,0 +1,24 @@
+{
+  "$schema": "./schema.json",
+  "id": "supermemory",
+  "name": "Supermemory",
+  "description": "Supermemory is a memory and context engine for AI apps and agents",
+  "logoType": "supermemory",
+  "categories": [
+    {
+      "name": "Official Accounts",
+      "contacts": [
+        { "product": "Official Supermemory Account", "handles": ["@supermemory"] }
+      ]
+    },
+    {
+      "name": "Founders",
+      "contacts": [
+        {
+          "product": "Founder",
+          "handles": ["@DhravyaShah"]
+        }
+      ]
+    }
+  ]
+}
