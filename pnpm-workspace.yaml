@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  lefthook: true
+  react-grab: false
+  sharp: true
+  workerd: true
