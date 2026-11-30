@@ -1,0 +1,23 @@
+{
+  "$schema": "./schema.json",
+  "id": "notra",
+  "name": "Notra",
+  "description": "Notra is a GEO tool that asks ChatGPT, Claude and Gemini the questions your buyers ask. It shows whether you appear, who appears instead and how to fix it.",
+  "logoType": "notra",
+  "website": "https://usenotra.com",
+  "categories": [
+    {
+      "name": "Official Accounts",
+      "contacts": [
+        { "product": "Official Notra Account", "handles": ["@usenotra"] }
+      ]
+    },
+    {
+      "name": "Team",
+      "contacts": [
+        { "product": "Founder", "handles": ["@dominikkoch"] },
+        { "product": "Founding Engineer", "handles": ["@miaugladiator1"] }
+      ]
+    }
+  ]
+}
